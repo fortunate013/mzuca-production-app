@@ -14,7 +14,7 @@ Build the image:
 docker build -t mzuca-production-app:v1 .
 Run the container:
 docker run --rm -d --name mzuca-production-app -p 8080:80 mzuca-production-app:v1
-Open [http://localhost:8080](http://localhost:8080). If port `8080` is busy, use another available host port, for example `-p 8082:80`.
+Open [http://localhost:8080](http://localhost:8080). If port 8080 is busy, use another available host port, for example -p 8082:80.
 
 ## Lint and security scans
 
